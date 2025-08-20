@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Men Slim Fit Shirt",
+    "price": 1299,
+    "mrp": 1999,
+    "discount": "35%",
+    "image": "/images/shirt1.jpg",
+    "category": "Men",
+    "sizes": ["S", "M", "L", "XL"]
+  },
+  {
+    "id": 2,
+    "name": "Women Printed Dress",
+    "price": 1599,
+    "mrp": 2299,
+    "discount": "30%",
+    "image": "/images/dress1.jpg",
+    "category": "Women",
+    "sizes": ["S", "M", "L"]
+  },
+  {
+    "id": 3,
+    "name": "Men Casual Sneakers",
+    "price": 1799,
+    "mrp": 2499,
+    "discount": "28%",
+    "image": "/images/shoes1.jpg",
+    "category": "Men",
+    "sizes": ["7", "8", "9", "10"]
+  },
+  {
+    "id": 4,
+    "name": "Kids Cartoon T-shirt",
+    "price": 599,
+    "mrp": 899,
+    "discount": "33%",
+    "image": "/images/kids1.jpg",
+    "category": "Kids",
+    "sizes": ["2Y", "4Y", "6Y", "8Y"]
+  },
+  {
+    "id": 5,
+    "name": "Women Handbag",
+    "price": 1299,
+    "mrp": 1899,
+    "discount": "31%",
+    "image": "/images/bag1.jpg",
+    "category": "Women",
+    "sizes": []
+  },
+  {
+    "id": 6,
+    "name": "Men Denim Jeans",
+    "price": 1999,
+    "mrp": 2999,
+    "discount": "33%",
+    "image": "/images/jeans1.jpg",
+    "category": "Men",
+    "sizes": ["30", "32", "34", "36"]
+  }
+]
